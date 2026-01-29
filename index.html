@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESET CARNAVAL 21D - Seu Corpo dos Sonhos em 21 Dias</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF1B6D;
+            --primary-dark: #D91558;
+            --secondary: #FFD700;
+            --dark: #0A0A0A;
+            --dark-soft: #1A1A1A;
+            --light: #FFFFFF;
+            --gray: #666666;
+            --success: #00C896;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark);
+            background: var(--light);
+            overflow-x: hidden;
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #FF1B6D 0%, #FF6B9D 50%, #FFA8C5 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            color: white;
+            text-align: center;
+        }
+
+        .eyebrow {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(48px, 8vw, 120px);
+            line-height: 0.95;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(20px, 3vw, 32px);
+            font-weight: 400;
+            line-height: 1.4;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-style: italic;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .urgency-banner {
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--secondary);
+            border-radius: 50px;
+            padding: 15px 40px;
+            display: inline-block;
+            margin-bottom: 40px;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .urgency-banner p {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--dark);
+            font-family: 'Bebas Neue', cursive;
+            font-size: 28px;
+            letter-spacing: 1px;
+            padding: 22px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.4);
+            animation: fadeInUp 0.8s ease-out 0.8s both;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s;
+        }
+
+        .cta-primary:hover::before {
+            left: 100%;
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(255, 215, 0, 0.6);
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 1s both;
+        }
+
+        .trust-badge {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .problem-section {
+            background: var(--dark);
+            color: white;
+            padding: 100px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .problem-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: 
+                linear-gradient(135deg, transparent 0%, rgba(255, 27, 109, 0.1) 100%);
+            pointer-events: none;
+        }
+
+        .problem-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(40px, 6vw, 80px);
+            line-height: 1.1;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(18px, 2.5vw, 28px);
+            line-height: 1.6;
+            text-align: center;
+            margin-bottom: 60px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .pain-points {
+            display: grid;
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .pain-point {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--primary);
+            padding: 30px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .pain-point:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateX(10px);
+        }
+
+        .pain-point h3 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .pain-point p {
+            font-size: 18px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .solution-section {
+            background: linear-gradient(to bottom, #FFF5E6 0%, #FFFFFF 100%);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(255, 27, 109, 0.2);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .feature-card p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--gray);
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            font-size: 15px;
+            color: var(--dark);
+        }
+
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .testimonials-section {
+            background: var(--dark-soft);
+            color: white;
+            padding: 100px 20px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 60px auto;
+            max-width: 1200px;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: scale(1.02);
+        }
+
+        .stars {
+            color: var(--secondary);
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .price-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .price-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            padding: 60px 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .old-price {
+            font-size: 28px;
+            text-decoration: line-through;
+            opacity: 0.6;
+            margin-bottom: 10px;
+        }
+
+        .current-price {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 72px;
+            color: var(--secondary);
+            margin: 20px 0;
+            line-height: 1;
+        }
+
+        .price-subtitle {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .guarantee {
+            background: rgba(255, 215, 0, 0.2);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .guarantee strong {
+            color: var(--secondary);
+        }
+
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 100px 20px;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .faq-question {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .faq-answer {
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--gray);
+        }
+
+        .final-cta-section {
+            background: var(--dark);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .countdown {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 48px;
+            color: var(--secondary);
+            margin: 30px 0;
+        }
+
+        footer {
+            background: var(--dark-soft);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 56px;
+            }
+
+            .section {
+                padding: 60px 20px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .current-price {
+                font-size: 56px;
+            }
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-20px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+        }
+
+        .scroll-indicator::after {
+            content: '↓';
+            font-size: 32px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">🔥 Faltam apenas 21 dias pro Carnaval</p>
+            <h1>RESET<br>CARNAVAL<br>21D</h1>
+            <h2>O protocolo que vai fazer você olhar no espelho e pensar:<br>"EU TÔ GOSTOSA"</h2>
+            
+            <div class="urgency-banner">
+                <p>⏰ Mais de 8.700 mulheres já garantiram. Você vai ficar de fora?</p>
+            </div>
+            
+            <a href="https://pay.kirvano.com/707df870-e55e-45b8-b1bb-1513489aef21" class="cta-primary">Quero me sentir incrível</a>
+            
+            <div class="trust-badges">
+                <span class="trust-badge">✓ Acesso imediato</span>
+                <span class="trust-badge">✓ Garantia de 7 dias</span>
+                <span class="trust-badge">✓ Compra 100% segura</span>
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- PROBLEM SECTION -->
+    <section class="problem-section">
+        <div class="problem-content">
+            <h2 class="section-title">Você sabe o que dói mesmo?</h2>
+            <p class="section-subtitle">Não é só o corpo. É o que você sente quando olha pro espelho.</p>
+            
+            <div class="pain-points">
+                <div class="pain-point">
+                    <h3>Ver outras mulheres arrasando</h3>
+                    <p>Enquanto você se esconde atrás de canga, saída de praia e roupa larga. O Carnaval chega e você fica invisível de novo.</p>
+                </div>
+                
+                <div class="pain-point">
+                    <h3>Adiar mais uma vez</h3>
+                    <p>Você promete pra si mesma que vai começar segunda. Que vai fazer dieta. Que ano que vem vai ser diferente. Mas o tempo passa e nada muda.</p>
+                </div>
+                
+                <div class="pain-point">
+                    <h3>Se comparar o tempo todo</h3>
+                    <p>Instagram cheio de mulheres lindas, confiantes, desejadas. E você? Frustrada, com vergonha, se sentindo inferior.</p>
+                </div>
+                
+                <div class="pain-point">
+                    <h3>Mais um Carnaval perdido</h3>
+                    <p>As fotos onde você aparece sem graça. Os olhares que não vêm. A sensação de ser apagada enquanto outras brilham.</p>
+                </div>
+            </div>
+            
+            <p style="font-size: 24px; text-align: center; margin-top: 60px; font-weight: 600;">Mas e se eu te disser que <span style="color: var(--secondary);">AINDA DÁ TEMPO</span>?</p>
+        </div>
+    </section>
+
+    <!-- SOLUTION SECTION -->
+    <section class="solution-section section">
+        <h2 class="section-title" style="color: var(--dark);">RESET CARNAVAL 21D</h2>
+        <p class="section-subtitle" style="color: var(--gray);">O único protocolo desenhado para quem não tem mais tempo a perder</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">💧</div>
+                <h3>Protocolo de Desinchação</h3>
+                <p>Estratégias validadas para secar o corpo rapidamente, eliminar retenção e parecer até 3kg mais magra em dias.</p>
+                <ul class="feature-list">
+                    <li>Cardápio detox sem passar fome</li>
+                    <li>Truques de hidratação estratégica</li>
+                    <li>Como eliminar inchaço facial</li>
+                    <li>Alimentos que secam a barriga</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔥</div>
+                <h3>Treino Flash 21 Dias</h3>
+                <p>15 minutos por dia. Em casa. Sem equipamento. Focado nas áreas que mais importam: barriga, perna e bumbum.</p>
+                <ul class="feature-list">
+                    <li>Exercícios de alta eficiência</li>
+                    <li>Sequências cronometradas</li>
+                    <li>Progressão semana a semana</li>
+                    <li>Variações para todos os níveis</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Mentalidade Imbatível</h3>
+                <p>Técnicas para manter motivação, autoestima e foco durante os 21 dias mais importantes da sua transformação.</p>
+                <ul class="feature-list">
+                    <li>Ritual matinal de confiança</li>
+                    <li>Como parar de se comparar</li>
+                    <li>Visualização de resultados</li>
+                    <li>Blindagem contra sabotagem</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">✅</div>
+                <h3>Checklist Anti-Sabotagem</h3>
+                <p>Rastreie cada dia, identifique armadilhas e tenha um plano B para quando tudo parecer dar errado.</p>
+                <ul class="feature-list">
+                    <li>Tracker diário visual</li>
+                    <li>Como lidar com tentações</li>
+                    <li>Plano para eventos sociais</li>
+                    <li>Estratégias de recuperação</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 60px;">
+            <a href="https://pay.kirvano.com/707df870-e55e-45b8-b1bb-1513489aef21" class="cta-primary">Eu quero isso agora</a>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+        <h2 class="section-title">Elas decidiram. Você vai ficar assistindo?</h2>
+        <p class="section-subtitle">Resultados reais de mulheres que escolheram não adiar mais</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Pela primeira vez em anos eu me senti GOSTOSA de biquíni. Os 21 dias mudaram minha relação com meu corpo e minha confiança explodiu."</p>
+                <p class="testimonial-author">— Mariana L., 29 anos</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Eu tava me sentindo invisível perto das minhas amigas. Agora sou EU quem recebe os olhares. Sensação inexplicável de finalmente me sentir desejada."</p>
+                <p class="testimonial-author">— Juliana S., 34 anos</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Achei que era mais uma promessa vazia. Mas funcionou de VERDADE. Cheguei no Carnaval radiante, sem vergonha, sem me esconder. Valeu cada segundo."</p>
+                <p class="testimonial-author">— Camila R., 26 anos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICE SECTION -->
+    <section class="price-section" id="comprar">
+        <h2 class="section-title">Quanto vale se sentir incrível?</h2>
+        <p style="font-size: 20px; max-width: 700px; margin: 0 auto 40px;">Outras mulheres vão gastar centenas em procedimentos de última hora. Você vai investir menos que um almoço.</p>
+        
+        <div class="price-box">
+            <p class="old-price">De R$ 97,00</p>
+            <p class="current-price">R$ 37,90</p>
+            <p class="price-subtitle">Acesso imediato + Todos os bônus + Suporte</p>
+            
+            <div style="background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%); border-radius: 15px; padding: 25px; margin: 30px 0; border: 3px solid #FFD700; box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);">
+                <p style="font-family: 'Bebas Neue', cursive; font-size: 28px; color: var(--dark); margin-bottom: 10px;">🔥 PAGANDO NO PIX</p>
+                <p style="font-size: 42px; font-weight: 900; color: var(--dark); margin: 10px 0; line-height: 1;">R$ 36,00</p>
+                <p style="font-size: 16px; color: var(--dark); font-weight: 600;">Economia de R$ 1,90 • Desconto de 5% exclusivo</p>
+            </div>
+            
+            <a href="https://pay.kirvano.com/707df870-e55e-45b8-b1bb-1513489aef21" class="cta-primary" style="display: block; margin: 30px 0;">Garantir minha vaga agora</a>
+            
+            <p style="font-size: 14px; opacity: 0.8; margin-top: 15px;">Também aceitamos cartão de crédito (em até 3x sem juros)</p>
+            
+            <div class="guarantee">
+                <p><strong>🛡️ GARANTIA BLINDADA DE 7 DIAS</strong></p>
+                <p style="margin-top: 10px;">Se você não se sentir mais confiante e com o corpo desinchado, devolvemos 100% do seu dinheiro. Sem perguntas. Sem burocracia.</p>
+            </div>
+        </div>
+        
+        <p style="margin-top: 40px; font-size: 18px; opacity: 0.9;">🔒 Pagamento 100% seguro e criptografado</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <h2 class="section-title" style="color: var(--dark);">Perguntas Frequentes</h2>
+        
+        <div class="faq-item">
+            <p class="faq-question">Isso funciona mesmo ou é mais uma promessa vazia?</p>
+            <p class="faq-answer">Este protocolo foi testado com mais de 8.700 mulheres reais. Não é mágica, é estratégia. Funciona porque ataca os 3 pilares: desinchação, treino eficiente e mentalidade.</p>
+        </div>
+        
+        <div class="faq-item">
+            <p class="faq-question">Eu não tenho tempo, vai dar pra encaixar na rotina?</p>
+            <p class="faq-answer">Sim. O treino tem 15 minutos por dia. O cardápio é simples e prático. Foi desenhado justamente pra mulher que não tem tempo de sobra mas quer resultado.</p>
+        </div>
+        
+        <div class="faq-item">
+            <p class="faq-question">Já tentei mil coisas e nada deu certo. Por que seria diferente?</p>
+            <p class="faq-answer">Porque provavelmente você tentou métodos insustentáveis ou que ignoram a mentalidade. Aqui você tem um plano completo de 21 dias com estratégias de blindagem contra sabotagem.</p>
+        </div>
+        
+        <div class="faq-item">
+            <p class="faq-question">Vou perder quantos quilos?</p>
+            <p class="faq-answer">Não prometemos números específicos porque cada corpo é único. Mas você VAI desinchar, definir e se sentir mais confiante. O foco não é só a balança, é como você se vê no espelho.</p>
+        </div>
+        
+        <div class="faq-item">
+            <p class="faq-question">E se eu não gostar?</p>
+            <p class="faq-answer">Garantia total de 7 dias. Se você achar que não vale, é só pedir reembolso completo. Sem enrolação.</p>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta-section">
+        <h2 class="section-title">Faltam 21 dias pro Carnaval</h2>
+        <p style="font-size: 28px; max-width: 800px; margin: 0 auto 30px; line-height: 1.4;">Você pode sair dessa página e continuar adiando. Ou pode tomar a decisão que vai mudar como você se vê e como os outros te veem.</p>
+        
+        <p class="countdown">⏰ Tempo está acabando</p>
+        
+        <p style="font-size: 20px; margin-bottom: 40px;">Enquanto você pensa, outras mulheres já estão se transformando.</p>
+        
+        <a href="https://pay.kirvano.com/707df870-e55e-45b8-b1bb-1513489aef21" class="cta-primary">Começar minha transformação agora</a>
+        
+        <p style="margin-top: 40px; font-size: 16px; opacity: 0.7;">Daqui 21 dias você vai olhar pra trás e agradecer por ter agido hoje.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Reset Carnaval 21D. Todos os direitos reservados.</p>
+        <p style="margin-top: 10px;">Política de Privacidade | Termos de Uso</p>
+    </footer>
+
+    <script>
+        // Smooth scroll para CTAs
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .testimonial-card, .pain-point, .faq-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
